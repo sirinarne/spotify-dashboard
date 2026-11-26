@@ -1,0 +1,6 @@
+voila
+ipywidgets
+pandas>=3.0
+numpy
+plotly
+ipython
